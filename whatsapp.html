@@ -1,0 +1,14 @@
+import webbrowser
+import urllib.parse
+
+a = "https://wa.me/"
+
+b = input("Nomor: ")
+c = input("Pesan: ")
+
+if b != "" and c != "":
+    d = urllib.parse.quote(c)
+    e = a + b + "?text=" + d
+    webbrowser.open(e)
+else:
+    print("input salah")
